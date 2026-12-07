@@ -35,6 +35,8 @@ Past:
 
 [Trajecstories-slit](https://theo-jaunet.github.io/trajectoyFov/): A web interface to produce summary stripes from first-person videos and associate them to trajectories.
 
+[Timepestry](https://github.com/centralelyon/timestories): A web interface to design data visualizations by mapping static videos (e.g., a timelapse) to temporal charts.
+
 ## Publications
 
 
