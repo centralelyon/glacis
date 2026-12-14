@@ -21,23 +21,90 @@ Past:
 
 ## Software
 
-[pipeoptz](https://github.com/centralelyon/pipeoptz/tree/main): A Python library for optimization of video processing pipelines.
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/centralelyon/pipeoptz">
+        <img src="figures/projects/pipeoptz.png" alt="pipeoptz screenshot" width="100%">
+      </a>
+      <br>
+      <b><a href="https://github.com/centralelyon/pipeoptz">pipeoptz</a></b>
+      <br>
+      A Python library for optimization of video processing pipelines.
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/centralelyon/pixel-mark">
+        <img src="figures/projects/pxm.png" alt="pixel-mark screenshot" width="100%">
+      </a>
+      <br>
+      <b><a href="https://github.com/centralelyon/pixel-mark">pixel-mark</a></b>
+      <br>
+      A JavaScript library to create visualizations based on images.
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/centralelyon/descript-pipeoptz">
+        <img src="figures/projects/descriptv1.png" alt="descript-pipeoptz screenshot" width="100%">
+      </a>
+      <br>
+      <b><a href="https://github.com/centralelyon/descript-pipeoptz">descript-pipeoptz</a></b>
+      <br>
+      A web interface to reverse-engineer data, marks, and encoding of visualization as raster images.
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/centralelyon/descript-sketches">
+        <img src="figures/projects/descript.png" alt="descript-sketch screenshot" width="100%">
+      </a>
+      <br>
+      <b><a href="https://github.com/centralelyon/descript-sketches">descript-sketch</a></b>
+      <br>
+      A web interface to extract hand-written marks and glyphs.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/centralelyon/idk">
+      <img src="figures/projects/idk.jpg" alt="idk screenshot" width="100%">
+      </a>
+      <br>
+      <b><a href="https://github.com/centralelyon/idk">idk</a></b>
+      <br>
+      A web interface to associate pixel-marks to timelines and trajectories.
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/centralelyon/trajectoryViewer">
+        <img src="figures/projects/trajectoryViewer.png" alt="trajectoryViewer screenshot" width="100%">
+      </a>
+      <br>
+      <b><a href="https://github.com/centralelyon/trajectoryViewer">trajectoryViewer</a></b>
+      <br>
+      A web interface to visualize a GPS trajectory and customize its style, labels, and waypoints.
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://theo-jaunet.github.io/trajectoyFov/">
+        <img src="figures/projects/trajecstory.jpg" alt="Trajecstories screenshot" width="100%">
+      </a>
+      <br>
+      <b><a href="https://theo-jaunet.github.io/trajectoyFov/">Trajecstories</a></b>
+      <br>
+      A web interface to produce summary stripes from first-person videos and associate them to trajectories.
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://github.com/centralelyon/timestories">
+        <img src="figures/projects/timpestry.jpg" alt="Timepestry screenshot" width="100%">
+      </a>
+      <br>
+      <b><a href="https://github.com/centralelyon/timestories">Timepestry</a></b>
+      <br>
+      A web interface to design data visualizations by mapping static videos (e.g., a timelapse) to temporal charts.
+    </td>
+  </tr>
+</table>
 
-[pixel-mark](https://github.com/centralelyon/pixel-mark): A JavaScript library to create visualizations based on images.
+## Publications & Presentations
 
-[descript-pipeoptz](https://github.com/centralelyon/descript-pipeoptz): A web interface to reverse-engineer data, marks, and encoding of visualization as raster images.
-
-[descript-sketch](https://github.com/centralelyon/descript-sketches): A web interface to extract hand-written marks and glyphs.
-
-[idk](https://github.com/centralelyon/idk): A web interface to associate pixel-marks to timelines and trajectories.
-
-[Trajecstories](https://github.com/centralelyon/trajectoryViewer): A web interface to visulalize a gps trajectory, and custom it's style, labels and waypoints.
-
-[Trajecstories-slit](https://theo-jaunet.github.io/trajectoyFov/): A web interface to produce summary stripes from first-person videos and associate them to trajectories.
-
-[Timepestry](https://github.com/centralelyon/timestories): A web interface to design data visualizations by mapping static videos (e.g., a timelapse) to temporal charts.
-
-## Publications
+* Journée Visu 2026:  [[slides]](https://docs.google.com/presentation/d/1n5YwWB2kKhSzg5f0gbTNFgnnGGx4QD5uCm2WPXn_Cw0/edit?usp=sharing) [[paper]](paper/journeeVisu.pdf)
+* Descript preprint: [[paper]](https://arxiv.org/abs/2612.16453)
+* Glacis Seminar: [[slides]](https://docs.google.com/presentation/d/1StTeUJ0EUXcB5UbFPJ9hWKT-iJbyqi23I3LKoyjaxJI/edit?usp=sharing)
 
 
 ## Credits
