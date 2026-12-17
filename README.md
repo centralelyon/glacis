@@ -100,12 +100,17 @@ Past:
   </tr>
 </table>
 
-## Publications & Presentations
+## Publications
 
-* Journée Visu 2026:  [[slides]](https://docs.google.com/presentation/d/1n5YwWB2kKhSzg5f0gbTNFgnnGGx4QD5uCm2WPXn_Cw0/edit?usp=sharing) [[paper]](paper/journeeVisu.pdf)
-* Descript preprint: [[paper]](https://arxiv.org/abs/2612.16453)
-* Glacis Seminar: [[slides]](https://docs.google.com/presentation/d/1StTeUJ0EUXcB5UbFPJ9hWKT-iJbyqi23I3LKoyjaxJI/edit?usp=sharing)
+* Théo Jaunet, Romain Vuillemot. **Etendre la Grammaire des Graphiques aux Marques Non-Paramétriques** Journée Visu, 2026 [[paper]](paper/journeeVisu.pdf)
+* Théo Jaunet, Romain Vuillemot. **Descript: Creating and Composing Reusable Image-Based
+  Palettes from Hand-Crafted Material** arxiv pre-print 2026 [[paper]](https://arxiv.org/abs/2612.16453)
 
+
+
+##  Talks
+* Théo Jaunet, Romain Vuillemot. **Etendre la Grammaire des Graphiques aux Marques Non-Paramétriques** Journée Visu, 2026 [[slides]](slides/journeeVisu26.pdf)
+* Théo Jaunet, Romain Vuillemot. **Creating and Composing Reusable Visualization with Raster Images** Ecole Centrale Lyon, 2026 [[slides]](slides/eclSeminar.pdf)
 
 ## Credits
 
